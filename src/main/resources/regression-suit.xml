@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Full Regression Suite">
+    <listeners>
+        <listener class-name="com.solvd.banking.listeners.TestReportListener" />
+    </listeners>
+    <test name="All Banking Modules">
+        <classes>
+            <class name="com.solvd.banking.tests.AccountTests"/>
+            <class name="com.solvd.banking.tests.AuthTests"/>
+            <class name="com.solvd.banking.tests.LoyaltyTests"/>
+            <class name="com.solvd.banking.tests.CurrencyTests"/>
+            <class name="com.solvd.banking.tests.LoanTests"/>
+        </classes>
+    </test>
+</suite>
